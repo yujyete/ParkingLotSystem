@@ -1,0 +1,70 @@
+# Parking Lot Management System - Compilation & Execution Instructions
+
+==========================================
+OPTION 1: Using Build Scripts (RECOMMENDED)
+==========================================
+
+**Windows:**
+  1. Open PowerShell in the project directory
+  2. Run: .\compile.bat
+  3. Run: .\run.bat
+
+**Linux/macOS:**
+  1. Open Terminal in the project directory
+  2. Run: ./compile.sh
+  3. Run: ./run.sh
+
+
+==========================================
+OPTION 2: Manual Compilation & Execution
+==========================================
+
+**Step 1: Navigate to Project Directory**
+  cd c:\Users\yujye\Desktop\ParkingLotSystem
+
+**Step 2: Compile All Java Files**
+
+Windows (PowerShell):
+  javac -d class_files `
+    java_files/main/java/com/parking/model/*.java `
+    java_files/main/java/com/parking/pattern/*.java `
+    java_files/main/java/com/parking/service/*.java `
+    java_files/main/java/com/parking/database/*.java `
+    java_files/main/java/com/parking/ui/*.java
+
+Or all in one line:
+  javac -d class_files java_files/main/java/com/parking/model/*.java java_files/main/java/com/parking/pattern/*.java java_files/main/java/com/parking/service/*.java java_files/main/java/com/parking/database/*.java java_files/main/java/com/parking/ui/*.java
+
+Linux/macOS:
+  javac -d class_files \
+    java_files/main/java/com/parking/model/*.java \
+    java_files/main/java/com/parking/pattern/*.java \
+    java_files/main/java/com/parking/service/*.java \
+    java_files/main/java/com/parking/database/*.java \
+    java_files/main/java/com/parking/ui/*.java
+
+**Step 3: Run the Application**
+
+Windows:
+  java -cp class_files com.parking.ui.MainWindow
+
+Linux/macOS:
+  java -cp class_files com.parking.ui.MainWindow
+
+
+==========================================
+OPTION 3: One-Command Solution (Windows)
+==========================================
+
+  cd c:\Users\yujye\Desktop\ParkingLotSystem; javac -d class_files java_files/main/java/com/parking/model/*.java java_files/main/java/com/parking/pattern/*.java java_files/main/java/com/parking/service/*.java java_files/main/java/com/parking/database/*.java java_files/main/java/com/parking/ui/*.java; java -cp class_files com.parking.ui.MainWindow
+
+
+==========================================
+NOTES
+==========================================
+
+- Compiled files go into: class_files/ folder
+- Source files are in: java_files/main/java/com/parking/
+- Main entry point: com.parking.ui.MainWindow
+- Requires Java 8 or higher
+- No external dependencies needed (uses standard Java Swing)
