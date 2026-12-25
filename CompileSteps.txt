@@ -20,7 +20,7 @@ OPTION 2: Manual Compilation & Execution
 ==========================================
 
 **Step 1: Navigate to Project Directory**
-  cd c:\Users\yujye\Desktop\ParkingLotSystem
+  cd ParkingLotSystem
 
 **Step 2: Compile All Java Files**
 
@@ -56,7 +56,7 @@ Linux/macOS:
 OPTION 3: One-Command Solution (Windows)
 ==========================================
 
-  cd c:\Users\yujye\Desktop\ParkingLotSystem; javac -d class_files java_files/main/java/com/parking/model/*.java java_files/main/java/com/parking/pattern/*.java java_files/main/java/com/parking/service/*.java java_files/main/java/com/parking/database/*.java java_files/main/java/com/parking/ui/*.java; java -cp class_files com.parking.ui.MainWindow
+  cd ParkingLotSystem; javac -d class_files java_files/main/java/com/parking/model/*.java java_files/main/java/com/parking/pattern/*.java java_files/main/java/com/parking/service/*.java java_files/main/java/com/parking/database/*.java java_files/main/java/com/parking/ui/*.java; java -cp class_files com.parking.ui.MainWindow
 
 
 ==========================================
