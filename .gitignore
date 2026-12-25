@@ -1,0 +1,14 @@
+# Compiled output
+class_files/
+*.class
+*.jar
+
+# Saved app data
+parking_data.ser
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
