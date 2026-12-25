@@ -66,5 +66,5 @@ NOTES
 - Compiled files go into: class_files/ folder
 - Source files are in: java_files/main/java/com/parking/
 - Main entry point: com.parking.ui.MainWindow
-- Requires Java 8 or higher
+- Requires JDK 10 or higher
 - No external dependencies needed (uses standard Java Swing)
