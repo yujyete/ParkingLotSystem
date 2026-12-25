@@ -1,6 +1,6 @@
 # Parking Lot Management System
 
-A Java Swing desktop app that simulates a 5-floor, 105-spot parking lot: vehicle entry and exit, billing, fines and reports.
+A Java Swing desktop app that simulates a 5-floor, 105-spot parking lot: vehicle entry and exit, billing, fines and reports. Built as a university group project.
 
 ![Admin panel](docs/admin.png)
 
